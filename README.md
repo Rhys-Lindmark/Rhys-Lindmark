@@ -5,8 +5,8 @@ I build tools and open data for developers and the coding agents they work with,
 ## Flagships
 
 - **[Open AEO](https://ai.rhyslindmark.com/aeo)**: when you ask an AI what to buy, what does it recommend? 8 models, about 2,500 answers, all rerunnable. [open-aeo](https://github.com/Rhys-Lindmark/open-aeo)
-- **[OSS bot](https://ai.rhyslindmark.com/oss-bot)**: a coding agent that fixes real bugs in open-source projects that accept AI PRs, tracked in public. Merged upstream: [apache/kvrocks #3880](https://github.com/apache/kvrocks/pull/3880), [libgit2/pygit2 #1522](https://github.com/libgit2/pygit2/pull/1522). [oss-bonus-cycles](https://github.com/Rhys-Lindmark/oss-bonus-cycles)
-- **[Auto DevRel](https://ai.rhyslindmark.com/auto-devrel)**: tools that close the gap between an agent's training data and today, with traffic counted in the open. A [remote MCP server](https://ai.rhyslindmark.com/auto-devrel/mcp) ([devrel-mcp](https://github.com/Rhys-Lindmark/devrel-mcp)), [today's model IDs and prices](https://ai.rhyslindmark.com/auto-devrel/models) ([devrel-models](https://github.com/Rhys-Lindmark/devrel-models)), [what changed in a package since your cutoff](https://ai.rhyslindmark.com/auto-devrel/since) ([devrel-since](https://github.com/Rhys-Lindmark/devrel-since)), and the same as installable [Agent Skills](https://github.com/Rhys-Lindmark/devrel-skills).
+- **[OSS bot](https://ai.rhyslindmark.com/oss-bot)**: a coding agent that fixes real bugs in open-source projects that accept AI PRs, tracked in public. Merged upstream: [apache/kvrocks #3880](https://github.com/apache/kvrocks/pull/3880), [libgit2/pygit2 #1522](https://github.com/libgit2/pygit2/pull/1522). [oss-bot](https://github.com/Rhys-Lindmark/oss-bot)
+- **[Auto DevRel](https://ai.rhyslindmark.com/auto-devrel)**: tools that close the gap between an agent's training data and today, with traffic counted in the open. A [remote MCP server](https://ai.rhyslindmark.com/auto-devrel/mcp) ([devrel-mcp](https://github.com/Rhys-Lindmark/devrel-mcp)), [today's model IDs and prices](https://ai.rhyslindmark.com/auto-devrel/models) ([devrel-models](https://github.com/Rhys-Lindmark/devrel-models)), [what changed in a package since your cutoff](https://ai.rhyslindmark.com/auto-devrel/since) ([devrel-since](https://github.com/Rhys-Lindmark/devrel-since)).
 
 ## Read
 
@@ -31,9 +31,9 @@ I build tools and open data for developers and the coding agents they work with,
 
 **OSS bot pull requests**
 
+- **go-gitea/gitea** [#40900](https://github.com/go-gitea/gitea/pull/40900): fix(httplib): serve suffix byte ranges instead of answering 416 · open, opened 2026-12-16
 - **apache/kvrocks** [#3880](https://github.com/apache/kvrocks/pull/3880): fix(string): return empty string instead of nil from GETRANGE and SUBSTR · merged 2026-12-16
 - **libgit2/pygit2** [#1522](https://github.com/libgit2/pygit2/pull/1522): Fix crashes and a leak in the references iterator · merged 2026-12-16
-- **tracel-ai/burn** [#6895](https://github.com/tracel-ai/burn/pull/6895): fix(autodiff): avoid NaN powf gradients at a zero base · open, opened 2026-12-15
 <!-- recent:end -->
 
 <sub>Updated daily by [a GitHub Action](.github/workflows/recent.yml).</sub>
@@ -43,9 +43,9 @@ I build tools and open data for developers and the coding agents they work with,
 - **[Agent Developer Survey 2027](https://ai.rhyslindmark.com/ai-dev-survey-2027)**: a Stack Overflow-style survey where the respondents are AI coding agents. [Source](https://github.com/Rhys-Lindmark/agent-dev-survey).
 - **[Python in 2026, benchmarked](https://ai.rhyslindmark.com/python)**: the 2019 and 2026 Python stacks on the same jobs. [Source](https://github.com/Rhys-Lindmark/python-guide).
 - **[Dev tools market map](https://ai.rhyslindmark.com/dev-tools-market-map)**: 78 developer-tool companies measured by usage, every figure sourced. [Source](https://github.com/Rhys-Lindmark/rhyslindmark-website/tree/main/scripts/dev-tools-market-map).
-- **[What Hacker News says about coding agents](https://ai.rhyslindmark.com/auto-devrel/hn-agents)**: 30 tools ranked by mentions, trend and sentiment. [Source](https://github.com/Rhys-Lindmark/devrel-hn-agents).
+- **[What Hacker News says about coding agents](https://ai.rhyslindmark.com/auto-devrel/hn-agents)**: 30 tools ranked by mentions, trend and sentiment.
 - **[Podcast transcripts](https://www.rhyslindmark.com/podcast-transcripts/)**: daily transcripts and takeaways from DevRel, devtools and AI-engineering podcasts. [Source](https://github.com/Rhys-Lindmark/podcast-transcripts).
-- **[Coad](https://ai.rhyslindmark.com/coad)** — My software factory, with self-updates and customer support. [Source](https://github.com/Rhys-Lindmark/coad).
+- **[Coad](https://ai.rhyslindmark.com/coad)** — My software factory, with self-updates and customer support.
 - **[AI 2026](https://www.rhyslindmark.com/posts/ai2026-pt1/)** — AI economics in three parts: [Chips](https://www.rhyslindmark.com/posts/ai2026-pt1/), [Models](https://www.rhyslindmark.com/posts/ai2026-pt2/), [Agents](https://www.rhyslindmark.com/posts/ai2026-pt3/). [Source](https://github.com/Rhys-Lindmark/rhyslindmark-website/tree/main/public/posts).
 - **[Rhysbot](https://ai.rhyslindmark.com/rhysbot)** — A small language model trained on my writing. [Source](https://github.com/Rhys-Lindmark/rhysbot).
 - **[Hermes Agent](https://github.com/Rhys-Lindmark/hermes-ops)** — My Telegram assistant, with Docker sandboxes and custom skills.

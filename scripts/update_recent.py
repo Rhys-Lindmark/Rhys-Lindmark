@@ -3,7 +3,7 @@
 Three sources, all public, standard library only:
 - newsletter posts: the Substack RSS feed
 - new pages on ai.rhyslindmark.com: Auto DevRel's experiments.json (launch dates)
-- the OSS bot's pull requests: public/prs.json in Rhys-Lindmark/oss-bonus-cycles
+- the OSS bot's pull requests: public/prs.json in Rhys-Lindmark/oss-bot
 
 A source that fails to load is skipped, so one outage never blanks the block.
 Run daily by .github/workflows/recent.yml; run it locally with `python3 scripts/update_recent.py`.
@@ -18,7 +18,7 @@ from email.utils import parsedate_to_datetime
 README = pathlib.Path(__file__).resolve().parent.parent / "README.md"
 FEED = "https://rhyslindmark.substack.com/feed"
 EXPERIMENTS = "https://raw.githubusercontent.com/Rhys-Lindmark/rhyslindmark-website/main/public/auto-devrel/experiments.json"
-PRS = "https://raw.githubusercontent.com/Rhys-Lindmark/oss-bonus-cycles/main/public/prs.json"
+PRS = "https://raw.githubusercontent.com/Rhys-Lindmark/oss-bot/main/public/prs.json"
 N = 3  # items per list
 
 
